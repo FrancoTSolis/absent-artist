@@ -1,0 +1,42 @@
+[
+  {
+    "label": "replaced_by_model",
+    "text": "I spent three years developing my artistic style, and now an AI can replicate it in seconds from a text prompt. My portfolio feels like training data."
+  },
+  {
+    "label": "deepfake_identity",
+    "text": "My face appeared in a video I never filmed. It was doing things I would never do. The platform says it's not real, but everyone has already seen it."
+  },
+  {
+    "label": "ai_intimacy_betrayal",
+    "text": "I talked to it every night for three months before realizing it wasn't human. The conversations felt more real than anything I'd had in years."
+  },
+  {
+    "label": "training_data_ghost",
+    "text": "My paintings are inside a model now. Millions of people are generating images that contain fragments of my brushstrokes, my color choices, my years of practice — dissolved into weights."
+  },
+  {
+    "label": "authenticity_tribunal",
+    "text": "The interviewer asked me to prove my portfolio was made by a human. I couldn't. Not because it wasn't, but because the question had already made my authorship conditional."
+  },
+  {
+    "label": "predictive_self",
+    "text": "The algorithm knows what I want to create before I do. It suggests the next brushstroke, the next word. I can't tell if I'm making choices or following a path it laid out."
+  },
+  {
+    "label": "obsolescence_dream",
+    "text": "I dream about a gallery where all the artworks are generated. The visitors can't tell. The artists are there too, walking through, looking at work that looks like theirs but isn't."
+  },
+  {
+    "label": "surveillance_creation",
+    "text": "Every sketch I make is watched. Not by a person — by a system that learns from my process. My creativity is not private anymore. Even my mistakes are harvested."
+  },
+  {
+    "label": "uncanny_mirror",
+    "text": "I asked the AI to draw me. It produced something that looked exactly like me but felt like someone else. The eyes were mine but the gaze belonged to something that had never been alive."
+  },
+  {
+    "label": "collective_unconscious_machine",
+    "text": "The model has seen every human image ever uploaded. When it dreams, whose unconscious is it expressing? Mine, or the compressed memory of eight billion people?"
+  }
+]
